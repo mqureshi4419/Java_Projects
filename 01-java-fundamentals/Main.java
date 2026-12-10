@@ -1,8 +1,15 @@
 public class Main {
-    
+
     public static void main(String[] args) {
 
-        System.out.print("I like pizza!");
+        // comments - This is my first comment
 
+        /*
+        comment multi-line
+        */
+
+
+        System.out.println("I like pizza!");
+        System.out.println("It's really good!");
     }
 }
